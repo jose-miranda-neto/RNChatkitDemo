@@ -23,7 +23,7 @@ You can read the full tutorial at: [Build a demo chat app with React Native and 
 1.  Clone the repo:
 
 ```
-git clone https://github.com/anchetaWern/RNChatkitDemo.git
+git clone https://github.com/jose-miranda-neto/RNChatkitDemo.git
 cd RNChatkitDemo
 ```
 
